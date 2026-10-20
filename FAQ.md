@@ -1,0 +1,4 @@
+# FAQ
+**¿Funciona sin internet?** Sí, los overlays son 100% locales. / Yes, overlays are fully local.
+**¿Licencia?** PolyForm Noncommercial 1.0.0.
+**¿Dónde reporto errores?** [Issues](https://github.com/AndorinaAI/open-stream-suite/issues/new/choose)
