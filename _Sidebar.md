@@ -1,13 +1,4 @@
-### 📖 [Índice · Index](INDEX)
-
-#### 🇪🇸 Español
-- 🏠 **[Inicio](Inicio)**
-- 📦 **[Instalación](Instalacion)**
-- 🎬 **[Configurar OBS](Configurar-OBS)**
-- 🔑 **[Conectar con Twitch](Conectar-con-Twitch)**
-- 🎨 **[Temas y escenas](Temas-y-Escenas)**
-- 🎛️ **[Plugins de decks](Plugins-de-Decks)**
-- ❓ **[Preguntas frecuentes](Preguntas-frecuentes)**
+### 📖 [Index · Índice](INDEX)
 
 #### 🇬🇧 English
 - 🏠 **[Home](Home)**
@@ -18,9 +9,18 @@
 - 🎛️ **[Deck Plugins](Deck-Plugins)**
 - ❓ **[FAQ](FAQ)**
 
+#### 🇪🇸 Español
+- 🏠 **[Inicio](Inicio)**
+- 📦 **[Instalación](Instalacion)**
+- 🎬 **[Configurar OBS](Configurar-OBS)**
+- 🔑 **[Conectar con Twitch](Conectar-con-Twitch)**
+- 🎨 **[Temas y escenas](Temas-y-Escenas)**
+- 🎛️ **[Plugins de decks](Plugins-de-Decks)**
+- ❓ **[Preguntas frecuentes](Preguntas-frecuentes)**
+
 ---
 
-#### 🔗 Comunidad / Community
+#### 🔗 Community / Comunidad
 - 💬 **[Discussions](https://github.com/AndorinaAI/open-stream-suite/discussions)**
 - 🐛 **[Issues](https://github.com/AndorinaAI/open-stream-suite/issues)**
-- 🌍 **[Traducciones (i18n)](https://github.com/AndorinaAI/open-stream-suite/issues/5)**
+- 🌍 **[Translations (i18n)](https://github.com/AndorinaAI/open-stream-suite/issues/5)**

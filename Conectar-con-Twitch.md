@@ -1,35 +1,11 @@
-# 🔑 Conectar con Twitch / Twitch Integration
+# 🔑 Connect to Twitch / Conectar con Twitch
 
 <p align="center">
-  <b>🇪🇸 Español</b> | <b>🇬🇧 English</b><br>
-  <i>(Haz clic para desplegar / Click below to toggle your language)</i>
+  <b>English</b> · [Español](Conectar-con-Twitch) | 📑 [Index](INDEX)<br>
+  <i>(Click below to toggle your language / Haz clic para cambiar de idioma)</i>
 </p>
 
 <details open>
-<summary><b>🇪🇸 Español — Configuración de API y EventSub de Twitch</b></summary>
-
-### 1. Crear tu aplicación en Twitch Developer Console
-1. Entra en [dev.twitch.tv/console/apps](https://dev.twitch.tv/console/apps) con tu cuenta de Twitch.
-2. Pulsa en **Registrar tu aplicación**.
-3. Pon un nombre (ej: `Open Stream Suite`).
-4. **URL de redireccionamiento de OAuth**: pon exactamente:
-   `http://localhost:8080/callback`
-5. Categoría: *Herramienta de retransmisión* o *Integración de chat*.
-6. Pulsa **Crear**. Obtendrás tu **Client ID** y genera un **Client Secret**.
-
-### 2. Guardar credenciales
-- Abre la app de escritorio (o edita `app/.env` copiando desde `app/.env.example`).
-- Pega tu `TWITCH_CLIENT_ID` y `TWITCH_CLIENT_SECRET`.
-- Pulsa en **Conectar con Twitch** para autorizar los permisos de chat IRC, EventSub (follows, subs, raids, recompensas de puntos del canal).
-
-> [!CAUTION]
-> **Seguridad:** Nunca compartas tu archivo `.env`, `.local_token` ni hagas capturas de pantalla de tus credenciales secretas.
-
-👉 Guía avanzada para túneles y webhooks: [`app/docs/DOMINIO_PROPIO_Y_WEBHOOKS.md`](https://github.com/AndorinaAI/open-stream-suite/blob/main/app/docs/DOMINIO_PROPIO_Y_WEBHOOKS.md)
-
-</details>
-
-<details>
 <summary><b>🇬🇧 English — Twitch API & EventSub Configuration</b></summary>
 
 ### 1. Register App in Twitch Developer Console
@@ -50,5 +26,29 @@
 > **Security Warning:** Never share your `.env` or `.local_token` files, or expose secrets on live streams.
 
 👉 Advanced webhook & tunnel guide: [`app/docs/DOMINIO_PROPIO_Y_WEBHOOKS.en.md`](https://github.com/AndorinaAI/open-stream-suite/blob/main/app/docs/DOMINIO_PROPIO_Y_WEBHOOKS.en.md)
+
+</details>
+
+<details>
+<summary><b>🇪🇸 Español — Configuración de API y EventSub de Twitch</b></summary>
+
+### 1. Crear tu aplicación en Twitch Developer Console
+1. Entra en [dev.twitch.tv/console/apps](https://dev.twitch.tv/console/apps) con tu cuenta de Twitch.
+2. Pulsa en **Registrar tu aplicación**.
+3. Pon un nombre (ej: `Open Stream Suite`).
+4. **URL de redireccionamiento de OAuth**: pon exactamente:
+   `http://localhost:8080/callback`
+5. Categoría: *Herramienta de retransmisión* o *Integración de chat*.
+6. Pulsa **Crear**. Obtendrás tu **Client ID** y genera un **Client Secret**.
+
+### 2. Guardar credenciales
+- Abre la app de escritorio (o edita `app/.env` copiando desde `app/.env.example`).
+- Pega tu `TWITCH_CLIENT_ID` y `TWITCH_CLIENT_SECRET`.
+- Pulsa en **Conectar con Twitch** para autorizar los permisos de chat IRC, EventSub (follows, subs, raids, recompensas de puntos del canal).
+
+> [!CAUTION]
+> **Seguridad:** Nunca compartas tu archivo `.env`, `.local_token` ni hagas capturas de pantalla de tus credenciales secretas.
+
+👉 Guía avanzada para túneles y webhooks: [`app/docs/DOMINIO_PROPIO_Y_WEBHOOKS.md`](https://github.com/AndorinaAI/open-stream-suite/blob/main/app/docs/DOMINIO_PROPIO_Y_WEBHOOKS.md)
 
 </details>

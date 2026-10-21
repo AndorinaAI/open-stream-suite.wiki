@@ -1,36 +1,11 @@
-# 🎨 Temas y Escenas / Themes & Scenes
+# 🎨 Themes & Scenes / Temas y Escenas
 
 <p align="center">
-  <b>🇪🇸 Español</b> | <b>🇬🇧 English</b><br>
-  <i>(Haz clic para desplegar / Click below to toggle your language)</i>
+  <b>English</b> · [Español](Temas-y-Escenas) | 📑 [Index](INDEX)<br>
+  <i>(Click below to toggle your language / Haz clic para cambiar de idioma)</i>
 </p>
 
 <details open>
-<summary><b>🇪🇸 Español — Catálogo de Temas, Escenas y Overlays Programadas</b></summary>
-
-### 1. Los 4 Packs de Temas Modulares
-Open Stream Suite incluye cuatro familias temáticas aisladas en `app/streamthemes/`:
-- **`Open_stream_Pack`**: Identidad oficial limpia, minimalista y técnica (Maker, Print, Terminal, Chill, Cyberpunk, Synthwave). Incluye escenas como `desktop_share`, `just_chatting` y `podcast_talk`.
-- **`Gamer_Pro_Pack`**: Diseñado para videojuegos competitivos, torneos y speedrunning (`gameplay_hud`, `speedrun_split`, `victory_clutch`).
-- **`Maker_Theme_Pack`**: Orientado a talleres, mesas de trabajo, programación y proyectos de fabricación (`maker-desk`, `maker-pc`, `print-machine`, `print-design`).
-- **`Cozy_LoFi_Pack`**: Atmósferas cálidas y relajantes (`study_pomodoro`, `cafe_chat`, `art_dual_cam`, `coffee-break`).
-
-### 2. Estilos Independientes por Escena y Restauración de Fábrica
-- Cada overlay de OBS puede tener su propio estilo visual independiente (ej: Arcade para Game, Chill para charla).
-- Cada tema cuenta con un respaldo `.default.json` / `.default.css` en disco. Si experimentas con colores o fuentes y quieres volver al diseño original, puedes pulsar **Restaurar de Fábrica** con 1 clic desde el panel.
-
-### 3. Lógica Programada en Overlays
-Las overlays son aplicaciones web dinámicas:
-- **Cronómetro de Splits (`speedrun_split`)**: cálculo de deltas (`+` / `-`), avance de tramos y HUD draggable.
-- **Temporizador Pomodoro (`study_pomodoro`)**: sincronizado al milisegundo con presets y clic para pausar.
-- **Gestor de Fases (`maker`)**: barra interactiva para cambiar la fase activa de tu proyecto.
-- **Conmutador Multicámara (`podcast_talk`)**: reconfigura el grid de cámaras con 1 clic.
-
-👉 Guía completa de desarrollo y creación de temas: [`app/docs/GUIA_CREAR_TEMAS_Y_ESCENAS_DESDE_CERO.md`](https://github.com/AndorinaAI/open-stream-suite/blob/main/app/docs/GUIA_CREAR_TEMAS_Y_ESCENAS_DESDE_CERO.md)
-
-</details>
-
-<details>
 <summary><b>🇬🇧 English — Theme Catalog, Scenes & Programmed Overlays</b></summary>
 
 ### 1. Four Modular Theme Packs
@@ -52,5 +27,30 @@ Overlays are dynamic broadcast web apps:
 - **Multicam Switcher (`podcast_talk`)**: Responsive CSS Grid camera switcher.
 
 👉 Complete theme creation guide: [`app/docs/GUIA_CREAR_TEMAS_Y_ESCENAS_DESDE_CERO.en.md`](https://github.com/AndorinaAI/open-stream-suite/blob/main/app/docs/GUIA_CREAR_TEMAS_Y_ESCENAS_DESDE_CERO.en.md)
+
+</details>
+
+<details>
+<summary><b>🇪🇸 Español — Catálogo de Temas, Escenas y Overlays Programadas</b></summary>
+
+### 1. Los 4 Packs de Temas Modulares
+Open Stream Suite incluye cuatro familias temáticas aisladas en `app/streamthemes/`:
+- **`Open_stream_Pack`**: Identidad oficial limpia, minimalista y técnica (Maker, Print, Terminal, Chill, Cyberpunk, Synthwave). Incluye escenas como `desktop_share`, `just_chatting` y `podcast_talk`.
+- **`Gamer_Pro_Pack`**: Diseñado para videojuegos competitivos, torneos y speedrunning (`gameplay_hud`, `speedrun_split`, `victory_clutch`).
+- **`Maker_Theme_Pack`**: Orientado a talleres, mesas de trabajo, programación y proyectos de fabricación (`maker-desk`, `maker-pc`, `print-machine`, `print-design`).
+- **`Cozy_LoFi_Pack`**: Atmósferas cálidas y relajantes (`study_pomodoro`, `cafe_chat`, `art_dual_cam`, `coffee-break`).
+
+### 2. Estilos Independientes por Escena y Restauración de Fábrica
+- Cada overlay de OBS puede tener su propio estilo visual independiente (ej: Arcade para Game, Chill para charla).
+- Cada tema cuenta con un respaldo `.default.json` / `.default.css` en disco. Si experimentas con colores o fuentes y quieres volver al diseño original, puedes pulsar **Restaurar de Fábrica** con 1 clic desde el panel.
+
+### 3. Lógica Programada en Overlays
+Las overlays son aplicaciones web dinámicas:
+- **Cronómetro de Splits (`speedrun_split`)**: cálculo de deltas (`+` / `-`), avance de tramos y HUD draggable.
+- **Temporizador Pomodoro (`study_pomodoro`)**: sincronizado al milisegundo con presets y clic para pausar.
+- **Gestor de Fases (`maker`)**: barra interactiva para cambiar la fase activa de tu proyecto.
+- **Conmutador Multicámara (`podcast_talk`)**: reconfigura el grid de cámaras con 1 clic.
+
+👉 Guía completa de desarrollo y creación de temas: [`app/docs/GUIA_CREAR_TEMAS_Y_ESCENAS_DESDE_CERO.md`](https://github.com/AndorinaAI/open-stream-suite/blob/main/app/docs/GUIA_CREAR_TEMAS_Y_ESCENAS_DESDE_CERO.md)
 
 </details>
