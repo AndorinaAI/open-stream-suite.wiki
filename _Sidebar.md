@@ -1,21 +1,26 @@
-### 📖 [Open Stream Suite Wiki](Home)
+### 📖 [Índice · Index](INDEX)
 
-<p align="center">
-  <b>🇪🇸 <a href="#espanol">ES</a></b> · <b>🇬🇧 <a href="#english">EN</a></b>
-</p>
-
-- 🏠 **[Inicio / Home](Home)**
-- 📦 **[Instalación / Installation](Instalacion)**
-- 🎬 **[Configurar OBS Studio](Configurar-OBS)**
+#### 🇪🇸 Español
+- 🏠 **[Inicio](Inicio)**
+- 📦 **[Instalación](Instalacion)**
+- 🎬 **[Configurar OBS](Configurar-OBS)**
 - 🔑 **[Conectar con Twitch](Conectar-con-Twitch)**
-- 🎨 **[Temas y Escenas / Themes](Temas-y-Escenas)**
-- 🎛️ **[Plugins para Decks](Plugins-de-Decks)**
-- ❓ **[Preguntas Frecuentes / FAQ](FAQ)**
+- 🎨 **[Temas y escenas](Temas-y-Escenas)**
+- 🎛️ **[Plugins de decks](Plugins-de-Decks)**
+- ❓ **[Preguntas frecuentes](Preguntas-frecuentes)**
+
+#### 🇬🇧 English
+- 🏠 **[Home](Home)**
+- 📦 **[Installation](Installation)**
+- 🎬 **[Configure OBS](Configure-OBS)**
+- 🔑 **[Connect to Twitch](Connect-to-Twitch)**
+- 🎨 **[Themes & Scenes](Themes-and-Scenes)**
+- 🎛️ **[Deck Plugins](Deck-Plugins)**
+- ❓ **[FAQ](FAQ)**
 
 ---
 
-#### 🔗 Enlaces Rápidos / Links
-- 🐙 **[Repositorio Principal](https://github.com/AndorinaAI/open-stream-suite)**
-- 💬 **[Discusiones / Forum](https://github.com/AndorinaAI/open-stream-suite/discussions)**
-- 🚨 **[Reportar Error / Issues](https://github.com/AndorinaAI/open-stream-suite/issues)**
+#### 🔗 Comunidad / Community
+- 💬 **[Discussions](https://github.com/AndorinaAI/open-stream-suite/discussions)**
+- 🐛 **[Issues](https://github.com/AndorinaAI/open-stream-suite/issues)**
 - 🌍 **[Traducciones (i18n)](https://github.com/AndorinaAI/open-stream-suite/issues/5)**
