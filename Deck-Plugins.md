@@ -1,7 +1,7 @@
 # 🎛️ Deck Plugins / Plugins para Decks
 
 <p align="center">
-  <b>English</b> · [Español](Plugins-de-Decks) | 📑 [Index](INDEX)<br>
+  <b>🇬🇧 English</b> | <a href="Plugins-de-Decks"><b>🇪🇸 Español</b></a> · 📑 <a href="INDEX"><b>Index</b></a><br>
   <i>(Click below to toggle your language / Haz clic para cambiar de idioma)</i>
 </p>
 

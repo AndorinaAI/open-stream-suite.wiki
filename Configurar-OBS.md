@@ -1,8 +1,8 @@
 # 🎬 Configure OBS Studio / Configurar OBS Studio
 
 <p align="center">
-  <b>English</b> · [Español](Configurar-OBS) | 📑 [Index](INDEX)<br>
-  <i>(Click below to toggle your language / Haz clic para cambiar de idioma)</i>
+  <a href="Configure-OBS"><b>🇬🇧 English</b></a> | <b>🇪🇸 Español</b> · 📑 <a href="INDEX"><b>Índice</b></a><br>
+  <i>(Haz clic abajo para cambiar de idioma / Click below to toggle your language)</i>
 </p>
 
 <details open>

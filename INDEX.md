@@ -1,7 +1,7 @@
 # 📑 Index · Índice
 
 <p align="center">
-  <b>🇬🇧 English</b> | <b>🇪🇸 Español</b><br>
+  <a href="Home"><b>🇬🇧 English</b></a> | <a href="Inicio"><b>🇪🇸 Español</b></a><br>
   <i>(Toggle language above or browse the bilingual table below / Cambia de idioma arriba)</i>
 </p>
 
@@ -13,7 +13,7 @@
 | **[Connect to Twitch](Connect-to-Twitch)** | **[Conectar con Twitch](Conectar-con-Twitch)** | Twitch API, IRC & EventSub / Conexión y credenciales |
 | **[Themes & Scenes](Themes-and-Scenes)** | **[Temas y Escenas](Temas-y-Escenas)** | 4 Theme packs & programmed logic / Packs y funciones |
 | **[Deck Plugins](Deck-Plugins)** | **[Plugins de Decks](Plugins-de-Decks)** | Stream Deck, Ajazz AKP05/153, OpenDeck |
-| **[FAQ](FAQ)** | **[Preguntas frecuentes](Preguntas-frecuentes)** | Offline, PolyForm license & OS feedback |
+| **[FAQ](FAQ)** | **[Preguntas frecuentes](Preguntas-frecuentes)** | Offline, CC BY-NC-SA 4.0 license & OS feedback |
 
 ---
 

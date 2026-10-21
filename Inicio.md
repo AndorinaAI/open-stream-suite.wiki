@@ -1,8 +1,8 @@
 # 🌟 Wiki de Open Stream Suite
 
 <p align="center">
-  <b>Español</b> · [English](Home) | 📑 [Índice](INDEX)<br>
-  <i>(Haz clic en cada bloque para desplegar tu idioma / Click below to toggle your language)</i>
+  <a href="Home"><b>🇬🇧 English</b></a> | <b>🇪🇸 Español</b> · 📑 <a href="INDEX"><b>Índice</b></a><br>
+  <i>(Haz clic abajo para cambiar de idioma / Click below to toggle your language)</i>
 </p>
 
 <details open>
@@ -37,6 +37,6 @@ Welcome to the **Open Stream Suite Official Wiki**. This knowledge base provides
 3. 🔑 **[Connecting with Twitch](Connect-to-Twitch)**: Twitch Developer API credentials, IRC chat bot, and local EventSub listener.
 4. 🎨 **[Themes & Scenes](Themes-and-Scenes)**: 4 modular theme packs, independent styles per scene, and programmed overlay logic.
 5. 🎛️ **[Macro Deck Plugins](Deck-Plugins)**: Integrations for Elgato Stream Deck, Ajazz AKP05/153, and OpenDeck / Bitfocus Companion.
-6. ❓ **[Frequently Asked Questions (FAQ)](FAQ)**: Offline capabilities, PolyForm licensing, and OS support.
+6. ❓ **[Frequently Asked Questions (FAQ)](FAQ)**: Offline capabilities, CC BY-NC-SA 4.0 licensing, and OS support.
 
 </details>

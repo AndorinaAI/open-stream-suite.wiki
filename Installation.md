@@ -1,7 +1,7 @@
 # 📦 Installation & Startup / Instalación e Inicio
 
 <p align="center">
-  <b>🇬🇧 English</b> | <b>🇪🇸 Español</b><br>
+  <b>🇬🇧 English</b> | <a href="Instalacion"><b>🇪🇸 Español</b></a> · 📑 <a href="INDEX"><b>Index</b></a><br>
   <i>(Click below to toggle your language / Haz clic para cambiar de idioma)</i>
 </p>
 

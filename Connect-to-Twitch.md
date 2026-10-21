@@ -1,7 +1,7 @@
 # 🔑 Connect to Twitch / Conectar con Twitch
 
 <p align="center">
-  <b>English</b> · [Español](Conectar-con-Twitch) | 📑 [Index](INDEX)<br>
+  <b>🇬🇧 English</b> | <a href="Conectar-con-Twitch"><b>🇪🇸 Español</b></a> · 📑 <a href="INDEX"><b>Index</b></a><br>
   <i>(Click below to toggle your language / Haz clic para cambiar de idioma)</i>
 </p>
 

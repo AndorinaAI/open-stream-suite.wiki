@@ -1,7 +1,7 @@
 # 🎨 Themes & Scenes / Temas y Escenas
 
 <p align="center">
-  <b>English</b> · [Español](Temas-y-Escenas) | 📑 [Index](INDEX)<br>
+  <b>🇬🇧 English</b> | <a href="Temas-y-Escenas"><b>🇪🇸 Español</b></a> · 📑 <a href="INDEX"><b>Index</b></a><br>
   <i>(Click below to toggle your language / Haz clic para cambiar de idioma)</i>
 </p>
 
